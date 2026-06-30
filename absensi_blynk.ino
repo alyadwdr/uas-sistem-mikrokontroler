@@ -41,7 +41,7 @@ struct Mahasiswa {
 };
 
 Mahasiswa database[] = {
-  {"A1 B2 C3 D4", "Alya",  "23552011340"},
+  {"01 02 03 04", "Alya",  "23552011340"},
   {"11 22 33 44", "Budi",  "23552011341"},
   {"AA BB CC DD", "Citra", "23552011342"}
 };
